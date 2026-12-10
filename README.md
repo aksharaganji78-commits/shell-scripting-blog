@@ -1,5 +1,4 @@
 # shell-scripting-blog
-A beginner-friendly Bash shell scripting project to display all files and directories in a given directory using user input and conditional statements.
 Developing a Shell Script to Display All Files in a Given Directory
 
 Author: Akshara ganji Srinivas 
